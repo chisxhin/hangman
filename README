@@ -1,0 +1,41 @@
+# Hangman Game
+
+A classic Hangman word-guessing game implemented in Python using the curses library for terminal-based UI with color support.
+
+## Features
+
+- 🎮 Classic Hangman gameplay with ASCII art
+- 🎨 Color-coded UI with customizable color themes
+- 📚 120+ words across 6 categories (Disney, Animals, Hobbies, Colors, Food, Objects)
+- 💰 Point system: $2000 per correctly guessed letter
+- 🔮 Hint system unlocks after 5 wrong guesses
+- ⌨️ Keyboard controls (A-Z to guess, ESC/Q to quit)
+- 📏 Automatic terminal size detection and warning
+- ✨ Blinking feedback animations
+
+## Requirements
+
+- Python 3.6 or higher
+- A terminal that supports curses (Linux, macOS, Windows with WSL or Cygwin)
+- Terminal size: Minimum 90x37 characters
+
+## Installation
+
+1. Clone or download the files:
+   - `main.py` - Entry point
+   - `game.py` - Game logic
+   - `ui.py` - UI functions
+
+2. No additional packages needed (curses is included in Python standard library)
+
+## How to Run
+
+```bash
+# Basic usage
+python3 main.py
+
+# With custom player name
+python3 main.py "YourName"
+
+# Disable colors (for terminals without color support)
+python3 main.py "YourName" false
